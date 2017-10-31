@@ -3,8 +3,10 @@
 In your IOS or Android project
 
 
-`AmcBottomBorderEntryRenderer.Init();
-Xamarin.Forms.Init();//platform specific init`
+``` cs
+AmcBottomBorderEntryRenderer.Init();
+Xamarin.Forms.Init();//platform specific init
+```
 
 ## Usage
 
@@ -17,28 +19,34 @@ Instead of an **Entry**, Use **AmcBottomBorderEntry**.
 
 Add the namespace : 
 
-`xmlns:controls="clr-namespace:Askmethat.XForms.Entries;assembly=Askmethat.XForms`
+``` cs
+xmlns:controls="clr-namespace:Askmethat.XForms.Controls.Entries;assembly=Askmethat.XForms.Controls
+```
 
 Here the xaml code : 
 
-`<controls:AmcBottomBorderEntry 
+``` xaml
+<controls:AmcBottomBorderEntry 
                 BackgroundColor="Navy" 
                 LineColor="White" 
                 TextColor="White" 
                 Placeholder="My Super Entry"
                 HorizontalOptions="FillAndExpand"
-                />`
+                />
+```
 
 
 #### Code
 
-`new AmcMaterialEntry()
+``` cs
+new AmcMaterialEntry()
             {
                 LineColor = Color.White,
                 TextColor = Color.White,
                 Placeholder = 'My Super Entry',
                 HorizontalOptions = LayoutOptions.CenterAndExpand
-            };`
+            };
+```
 
 
-![](https://github.com/AlexTeixeira/Askmethat-XForms/blob/development/images/Entries/BottomBordererEntry.png)
+![](https://github.com/AlexTeixeira/Askmethat-XForms-Controls/blob/development/images/Entries/BottomBordererEntry.png)
