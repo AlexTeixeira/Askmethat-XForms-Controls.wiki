@@ -41,3 +41,13 @@ Here the xaml code :
         IconAlignment="Right" />
 ```
 
+#### Code
+
+``` cs
+new AmcIconedButton(){
+                IconAlignment = IconAlignment.Left,
+                Icon = "arrow",
+                TextMargin = 20
+            }
+```
+
