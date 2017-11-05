@@ -28,7 +28,7 @@ xmlns:controls="clr-namespace:Askmethat.XForms.Controls.Buttons;assembly=Askmeth
 Here the xaml code : 
 
 ``` xaml
-        <controls:AmcIconedButton 
+    <controls:AmcIconedButton 
         TextMargin="20"
         x:Name="AmcBottomBorderEntry" 
         Clicked="AmcBorderEntryClick"  
@@ -44,10 +44,10 @@ Here the xaml code :
 #### Code
 
 ``` cs
-new AmcIconedButton(){
-                IconAlignment = IconAlignment.Left,
-                Icon = "arrow",
-                TextMargin = 20
-            }
+   new AmcIconedButton(){
+        IconAlignment = IconAlignment.Left,
+        Icon = "arrow",
+        TextMargin = 20
+   }
 ```
 
