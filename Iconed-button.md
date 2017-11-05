@@ -12,6 +12,6 @@ AmcIconedButtonRenderer.Init();
 
 Instead of a **Button**, Use **AmcIconedButton**.
 
-**Icon** is the string of your icon ( Asset for iOS and drawable for Android ).
-**IconAlignment** is the alignment of your icon (Left or Right)
-**TextMargin** is the margin you want between the text and the nearest button border.
+- **Icon** is the string of your icon ( Asset for iOS and drawable for Android ).
+- **IconAlignment** is the alignment of your icon (Left or Right)
+- **TextMargin** is the margin you want between the text and the nearest button border.
