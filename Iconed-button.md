@@ -15,7 +15,8 @@ Instead of a **Button**, Use **AmcIconedButton**.
 - **Icon** is the string of your icon ( Asset for iOS and drawable for Android ).
 - **IconAlignment** is the alignment of your icon (Left or Right)
 - **TextMargin** is the margin you want between the text and the nearest button border.
-
+- **IconLeftOrRightMargin** is the margin you want between the icon and the nearest button border.
+- **IconVerticalScale** Scale the image substracting the given number ( in pixel ).
 
 #### XAML :
 
@@ -38,7 +39,10 @@ Here the xaml code :
         HorizontalOptions="Fill" 
         Text="Go to Bottom Border Entry" 
         Icon="arrow" 
-        IconAlignment="Right" />
+        IconAlignment="Right"
+        IconLeftOrRightMargin="5"
+        IconVerticalScale="5"
+ />
 ```
 
 #### Code
@@ -47,7 +51,9 @@ Here the xaml code :
    new AmcIconedButton(){
         IconAlignment = IconAlignment.Left,
         Icon = "arrow",
-        TextMargin = 20
+        TextMargin = 20,
+        IconLeftOrRightMargin=5
+        IconVerticalScale=5
    }
 ```
 
